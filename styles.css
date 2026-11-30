@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -109,4 +108,199 @@ footer p {
     padding: 15px 8%;
     font-size: 12px;
     color: #666;
+}
+
+/* GENERAL */
+:root { --azul: #2f80ed; }
+html { scroll-behavior: smooth; }
+main, header, footer { width: min(1240px, calc(100% - 48px)); margin: 0 auto; }
+header, footer { padding-left: 0; padding-right: 0; }
+header { height: 68px; }
+.divheader1 { font-size: 17px; font-weight: normal; }
+.divheader2 a { text-decoration: none; color: #222; font-size: 15px; }
+.divheader2 a:hover { color: var(--azul); }
+.divheader3 button { font-size: 14px; padding: 11px 18px; }
+button, input { font-family: inherit; }
+a { text-decoration: none; }
+.buscar, .sign { background: var(--azul); color: white; border: none; border-radius: 5px; padding: 13px 18px; cursor: pointer; }
+.contenedor-portada {
+    position: relative;
+    height: 500px;
+    margin-top: 14px;
+    background: linear-gradient(#184f70, #aac2cc);
+    border-radius: 10px;
+}
+
+.portada, .oscurecer {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.portada { position: absolute; bottom: 0; height: 100%; object-fit: cover; display: block; object-position: center; border-radius: 10px; }
+.oscurecer {
+    position: absolute;
+    inset: 0;
+    background: #0005;
+}
+
+.textos-portada {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 85%;
+    text-align: center;
+    color: white;
+}
+
+.texto1 { font-size: 32px; margin: 0 0 22px; }
+.texto2 { max-width: 650px; margin: 0 auto; font-size: 18px; line-height: 1.5; }
+
+.inputs {
+    display: grid;
+    grid-template-columns: 1.55fr 1fr 1fr 1.25fr .88fr;
+    gap: 12px;
+    align-items: center;
+    border-radius: 10px;
+    width: min(1030px, 92%);
+    padding: 10px;
+    background-color: white;
+    box-shadow: 0 8px 24px #0002;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%, 50%);
+}
+
+.input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #f2f2f2;
+    border-radius: 4px;
+    height: 43px;
+    padding: 0 12px;
+    color: #777;
+}
+
+.input span { font-size: 21px; }
+.input input {
+    color: #4f4f4f;
+    background: transparent;
+    border: 0;
+    min-width: 0;
+    width: 100%;
+    font-size: 14px;
+}
+
+.buscar { height: 43px; padding: 0; }
+
+.COVID {
+    background-color: #fcefca;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 82px 0 0;
+    min-height: 72px;
+    padding: 12px 24px;
+}
+
+.alerta { font-size: 29px; color: #555; }
+.COVID p { margin: 0; font-size: 14px; }
+.COVID a, .explorar a, .ver-mas { color: var(--azul); }
+
+.seccion { margin-top: 58px; }
+h2 { font-size: 28px; letter-spacing: -.65px; margin: 0 0 24px; }
+.descripcion { max-width: 620px; line-height: 1.5; margin: -8px 0 28px; }
+
+.tarjetas { display: grid; gap: 20px; }
+.cuatro { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.tres { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+.tarjeta img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+
+.tarjeta h3 { font-size: 20px; margin: 14px 0 7px; }
+.tarjeta p { font-size: 14px; margin: 0; }
+
+.inspiracion {
+    position: relative;
+    height: 280px;
+    border-radius: 8px;
+    overflow: hidden;
+    color: white;
+}
+
+.inspiracion img { width: 100%; height: 100%; object-fit: cover; }
+.inspiracion::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 20%, #000c);
+}
+
+.inspiracion div { position: absolute; bottom: 20px; left: 20px; right: 20px; z-index: 1; }
+.inspiracion h3 { font-size: 20px; margin: 0 0 12px; }
+.inspiracion p { font-size: 14px; line-height: 1.5; margin: 0; }
+.hoteles .tarjeta img { aspect-ratio: 1 / 1; }
+
+.aplicacion {
+    margin-top: 60px;
+    min-height: 280px;
+    border-radius: 8px;
+    padding: 55px 70px;
+    display: flex;
+    align-items: center;
+    color: white;
+    position: relative; overflow: hidden;
+    background: linear-gradient(90deg, #00385a99, #00385a22), url("images/playa-olas.jpg") center / cover no-repeat;
+}
+
+.aplicacion div { max-width: 540px; position: relative; z-index: 1; }
+.aplicacion h2 { line-height: 1.4; margin-bottom: 30px; }
+.explorar { text-align: center; margin: 85px 0; }
+.explorar h2 { margin-bottom: 18px; }
+
+.input img { width: 20px; height: 20px; object-fit: contain; }
+.alerta { width: 30px; height: 30px; object-fit: contain; }
+.telefono { position: absolute; height: 150%; width: auto; right: 4%; bottom: -31%; transform: rotate(-14deg); }
+footer { display: grid; grid-template-columns: 1.3fr repeat(4, 1fr); gap: 35px; }
+footer p { line-height: 1.4; }
+footer p.ver-mas { color: var(--azul); }
+.footer-logo > p { margin-left: 32px; max-width: 180px; }
+@media (max-width: 950px) {
+    .divheader2 { gap: 15px; }
+    .inputs { grid-template-columns: repeat(2, 1fr); }
+    .buscar { grid-column: span 2; }
+    .COVID { margin-top: 125px; }
+    footer { grid-template-columns: repeat(3,1fr); }
+    .aplicacion { padding: 35px; }
+    .aplicacion div { max-width: 55%; }
+}
+@media (max-width: 650px) {
+    main, header, footer { width: calc(100% - 32px); }
+    header { height: auto; flex-wrap: wrap; gap: 15px; padding: 12px 0; }
+    .divheader2 { order: 3; width: 100%; justify-content: space-between; gap: 6px; }
+    .divheader2 a { font-size: 13px; }
+    .divheader3 button { padding: 8px 10px; }
+    .contenedor-portada { height: 350px; }
+    .texto1 { font-size: 26px; }
+    .texto2 { font-size: 15px; }
+    .textos-portada { top: 39%; }
+    .cuatro { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .tres { grid-template-columns: 1fr; }
+    h2 { font-size: 23px; }
+    .tarjeta h3 { font-size: 17px; }
+    .aplicacion { padding: 25px; }
+    .aplicacion div { max-width: 65%; }
+    .telefono { right: -18%; }
+    footer { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 24px; }
+    .footer-logo { grid-column: span 2; }
 }

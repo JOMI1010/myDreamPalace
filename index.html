@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -17,11 +16,11 @@
         </div>
 
         <nav class="divheader2">
-            <button>Home</button>
-            <button>Discover</button>
-            <button>Activities</button>
-            <button>About</button>
-            <button>Contact</button>
+            <a href="#">Home</a>
+            <a href="#discover">Discover</a>
+            <a href="#activities">Activities</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
         </nav>
 
         <div class="divheader3">
@@ -32,10 +31,72 @@
     </header>
 
     <main>
+        <section class="contenedor-portada">
+            <img class="portada" src="images/portada.jpg" alt="Sydney harbour">
+            <div class="oscurecer"></div>
+            <div class="textos-portada">
+                <h1 class="texto1">Enjoy Your Dream Vacation</h1>
+                <p class="texto2">Plan and book our perfect trip with expert advice, travel tips, destination information and inspiration from us</p>
+            </div>
+            <form class="inputs">
+                <label class="input"><img src="images/Group (1).png" alt=""><input type="text" aria-label="Destination" placeholder="Where are you going?"></label>
+                <label class="input"><img src="images/Group.png" alt=""><input type="text" aria-label="Check in date" placeholder="Check in date"></label>
+                <label class="input"><img src="images/Group.png" alt=""><input type="text" aria-label="Check out date" placeholder="Check out date"></label>
+                <label class="input"><img src="images/user-square 1.png" alt=""><input type="number" min="1" aria-label="Guests" placeholder="Guests"></label>
+                <button class="buscar" type="submit">Search</button>
+            </form>
+        </section>
 
+        <div class="COVID">
+            <img class="alerta" src="images/danger 1.png" alt="">
+            <p>Check the latest COVID-19 restrictions before you travel. <a href="#contact">Learn more</a></p>
+        </div>
+
+        <section id="discover" class="seccion">
+            <h2>Enjoy your dream vacation</h2>
+            <p class="descripcion">Plan and book our perfect trip with expert advice, travel tips, destination information and inspiration from us</p>
+            <div class="tarjetas cuatro">
+                <article class="tarjeta"><img src="images/sydney-atardecer.jpg" alt="Australian harbour"><h3>Australia</h3><p>2246 properties</p></article>
+                <article class="tarjeta"><img src="images/fuji-templo.jpg" alt="Mount Fuji and a pagoda"><h3>Japan</h3><p>1278 properties</p></article>
+                <article class="tarjeta"><img src="images/montaña-playa.jpg" alt="New Zealand coastline"><h3>New Zealand</h3><p>480 properties</p></article>
+                <article class="tarjeta"><img src="images/playa-casas-naranjas.jpg" alt="Greek coastal town"><h3>Greece</h3><p>320 properties</p></article>
+            </div>
+        </section>
+
+        <section id="activities" class="seccion">
+            <h2>Get inspiration for your next trip</h2>
+            <div class="tarjetas tres">
+                <article class="inspiracion"><img src="images/sydney.jpg" alt=""><div><h3>Sydney's 10 most fashionable 5 star hotels</h3><p>Browse the fastest growing tourism sector in the heart of Australia's tourism capital.</p></div></article>
+                <article class="inspiracion"><img src="images/restaurante.jpg" alt=""><div><h3>Top cities for Vegan Travellers</h3><p>Top sites where you do not have to worry about being a vegan. Our tourist guide is here...</p></div></article>
+                <article class="inspiracion"><img src="images/montaña.jpg" alt=""><div><h3>World's top destinations during and post covid timeline</h3><p>Here's where your next destination could be.</p></div></article>
+            </div>
+        </section>
+
+        <section class="seccion hoteles">
+            <h2>Popular hotels</h2>
+            <div class="tarjetas cuatro">
+                <article class="tarjeta"><img src="images/hotel-clean.jpg" alt="Hotel swimming pool"><h3>Lakeside Motel Waterfront</h3><p>2246 properties</p></article>
+                <article class="tarjeta"><img src="images/terraza-japo.jpg" alt="Resort terrace"><h3>Recce Graham resort</h3><p>1278 properties</p></article>
+                <article class="tarjeta"><img src="images/hotel-playa.jpg" alt="Hotel near the beach"><h3>Fireside Dinners</h3><p>480 properties</p></article>
+                <article class="tarjeta"><img src="images/sombrillas.jpg" alt="Beach umbrellas"><h3>Oculous Inn Stay</h3><p>320 properties</p></article>
+            </div>
+        </section>
+
+        <section class="aplicacion">
+            <img class="telefono" src="images/mano-telefono.png" alt="Mobile application">
+            <div>
+                <h2>Download the mobile application for bonus coupons and travel codes</h2>
+                <button class="sign" type="button">Download mobile app</button>
+            </div>
+        </section>
+
+        <section id="about" class="explorar">
+            <h2>Explore the world with My Dream place</h2>
+            <a href="#discover">Discover new places and experiences</a>
+        </section>
     </main>
 
-    <footer>
+    <footer id="contact">
 
         <div class="footer-logo">
             <div class="footer-title">
@@ -62,7 +123,7 @@
             <p>Greece</p>
             <p>Maldives</p>
             <p>Singapore</p>
-            <p>See more</p>
+            <p class="ver-mas">See more</p>
         </div>
 
         <div>
