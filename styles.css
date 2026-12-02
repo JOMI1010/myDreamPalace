@@ -288,18 +288,37 @@ h2 { font-size: 28px; letter-spacing: -.65px; margin: 0 0 24px; }
     color: white;
 }
 
-.inspiracion img { width: 100%; height: 100%; object-fit: cover; }
+.inspiracion img {
+    width: 100%;
+    height: 100%; 
+    object-fit: cover; 
+}
 .inspiracion::after {
     content: "";
     position: absolute;
-    inset: 0;
+    inset: 0; /*Es como poner top:0, left:0... pero lo he buscado y me a parecido mejor*/
     background: linear-gradient(transparent 20%, #000c);
 }
 
-.inspiracion div { position: absolute; bottom: 20px; left: 20px; right: 20px; z-index: 1; }
-.inspiracion h3 { font-size: 20px; margin: 0 0 12px; }
-.inspiracion p { font-size: 14px; line-height: 1.5; margin: 0; }
-.hoteles .tarjeta img { aspect-ratio: 1 / 1; }
+.inspiracion div { 
+    position: absolute; 
+    bottom: 20px; 
+    left: 20px; 
+    right: 20px; 
+    z-index: 1; 
+}
+.inspiracion h3 { 
+    font-size: 20px; 
+    margin: 0 0 12px; 
+}
+.inspiracion p { 
+    font-size: 14px; 
+    line-height: 1.5; 
+    margin: 0; 
+}
+.hoteles .tarjeta img { 
+    aspect-ratio: 1 / 1; 
+}
 
 .aplicacion {
     margin-top: 60px;
